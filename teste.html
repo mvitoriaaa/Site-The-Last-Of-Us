@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<style>
+.container-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 20px;
+}
+
+.product-card {
+  width: 280px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  padding: 15px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+/* Estilos para os elementos internos dos cards */
+.product-image {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.product-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.discount {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #ff4444;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .product-card {
+      width: calc(50% - 15px);
+  }
+}
+
+@media (max-width: 480px) {
+  .product-card {
+      width: 100%;
+  }
+}
+
+</style>
+
+<body>
+  
+<section id="sobre" class="stack fade-in panel" aria-labelledby="sobre-title">
+  <h2 id="sobre-title">Sobre</h2>
+  <section class="container-cards">
+    <article class="product-card">
+      <div class="product-image">
+        <img src="https://www.veinerd.com/uploads/products/large/lastofus-manga.jpg" alt="Camiseta The Last of Us - Fireflies">
+        <span class="discount">-20% OFF</span>
+      </div>
+  
+      <h2 class="product-title">Camiseta The Last of Us - Fireflies</h2>
+      
+      <div class="rating">
+        ⭐⭐⭐⭐☆
+      </div>
+  
+      <p class="free-shipping">FRETE GRÁTIS</p>
+      
+      <p class="old-price">R$ 149,90</p>
+      <p class="new-price">R$ 119,90 <span class="pix">no Pix</span></p>
+      <p class="installments">ou 3x de R$ 39,97</p>
+      
+      <button class="buy-btn">Comprar</button>
+    </article>
+  
+    <article class="product-card">
+      <div class="product-image">
+        <img src="https://m.media-amazon.com/images/I/71+4eWFS6DL._AC_UL1500_.jpg" alt="Camiseta The Last of Us - Ellie">
+        <span class="discount">-15% OFF</span>
+      </div>
+  
+      <h2 class="product-title">Camiseta The Last of Us - Ellie</h2>
+      
+      <div class="rating">
+        ⭐⭐⭐⭐⭐
+      </div>
+  
+      <p class="free-shipping">FRETE GRÁTIS</p>
+      
+      <p class="old-price">R$ 139,90</p>
+      <p class="new-price">R$ 118,90 <span class="pix">no Pix</span></p>
+      <p class="installments">ou 2x de R$ 59,45</p>
+      
+      <button class="buy-btn">Comprar</button>
+    </article>
+  
+    <article class="product-card">
+      <div class="product-image">
+        <img src="https://m.media-amazon.com/images/I/81hV5M2zZNL._AC_UL1500_.jpg" alt="Camiseta The Last of Us - Abby">
+        <span class="discount">-10% OFF</span>
+      </div>
+  
+      <h2 class="product-title">Camiseta The Last of Us - Abby</h2>
+      
+      <div class="rating">
+        ⭐⭐⭐⭐☆
+      </div>
+  
+      <p class="free-shipping">FRETE GRÁTIS</p>
+      
+      <p class="old-price">R$ 129,90</p>
+      <p class="new-price">R$ 116,90 <span class="pix">no Pix</span></p>
+      <p class="installments">ou 3x de R$ 38,97</p>
+      
+      <button class="buy-btn">Comprar</button>
+    </article>
+  
+    <article class="product-card">
+      <div class="product-image">
+        <img src="https://m.media-amazon.com/images/I/71LrHYg5koL._AC_UL1500_.jpg" alt="Moletom The Last of Us - Fireflies">
+        <span class="discount">-25% OFF</span>
+      </div>
+  
+      <h2 class="product-title">Moletom The Last of Us - Fireflies</h2>
+      
+      <div class="rating">
+        ⭐⭐⭐⭐⭐
+      </div>
+  
+      <p class="free-shipping">FRETE GRÁTIS</p>
+      
+      <p class="old-price">R$ 249,90</p>
+      <p class="new-price">R$ 186,90 <span class="pix">no Pix</span></p>
+      <p class="installments">ou 4x de R$ 46,72</p>
+      
+      <button class="buy-btn">Comprar</button>
+    </article>
+  </section>
+
+</body>
+</html>
